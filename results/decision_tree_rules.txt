@@ -1,0 +1,196 @@
+|--- SFH <= 0.50
+|   |--- SSLfinal_State <= -0.50
+|   |   |--- Request_URL <= 0.50
+|   |   |   |--- URL_Length <= 0.50
+|   |   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |--- SFH <= -0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- SFH >  -0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- URL_Length >  0.50
+|   |   |   |   |--- URL_of_Anchor <= -0.50
+|   |   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |   |--- having_IP_Address <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- having_IP_Address >  0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- URL_of_Anchor >  -0.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- Request_URL >  0.50
+|   |   |   |--- class: 0
+|   |--- SSLfinal_State >  -0.50
+|   |   |--- web_traffic <= -0.50
+|   |   |   |--- SFH <= -0.50
+|   |   |   |   |--- popUpWidnow <= -0.50
+|   |   |   |   |   |--- URL_Length <= 0.50
+|   |   |   |   |   |   |--- SSLfinal_State <= 0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- SSLfinal_State >  0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- URL_Length >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- popUpWidnow >  -0.50
+|   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |--- URL_of_Anchor <= -0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- URL_of_Anchor >  -0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- SFH >  -0.50
+|   |   |   |   |--- URL_of_Anchor <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- URL_of_Anchor >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- web_traffic >  -0.50
+|   |   |   |--- SSLfinal_State <= 0.50
+|   |   |   |   |--- SFH <= -0.50
+|   |   |   |   |   |--- popUpWidnow <= -0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- popUpWidnow >  -0.50
+|   |   |   |   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- SFH >  -0.50
+|   |   |   |   |   |--- URL_of_Anchor <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- URL_of_Anchor >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- SSLfinal_State >  0.50
+|   |   |   |   |--- popUpWidnow <= -0.50
+|   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |--- URL_of_Anchor <= 0.50
+|   |   |   |   |   |   |   |--- URL_Length <= 0.50
+|   |   |   |   |   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |   |   |   |   |--- URL_of_Anchor <= -0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- URL_of_Anchor >  -0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- URL_Length >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- URL_of_Anchor >  0.50
+|   |   |   |   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |--- URL_of_Anchor <= 0.50
+|   |   |   |   |   |   |   |--- web_traffic <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- web_traffic >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- URL_of_Anchor >  0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- popUpWidnow >  -0.50
+|   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |--- URL_of_Anchor <= 0.50
+|   |   |   |   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- URL_of_Anchor >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |--- SFH <= -0.50
+|   |   |   |   |   |   |   |--- URL_of_Anchor <= -0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- URL_of_Anchor >  -0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- SFH >  -0.50
+|   |   |   |   |   |   |   |--- class: 0
+|--- SFH >  0.50
+|   |--- popUpWidnow <= -0.50
+|   |   |--- SSLfinal_State <= 0.50
+|   |   |   |--- web_traffic <= -0.50
+|   |   |   |   |--- URL_of_Anchor <= -0.50
+|   |   |   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- URL_of_Anchor >  -0.50
+|   |   |   |   |   |--- Request_URL <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Request_URL >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- web_traffic >  -0.50
+|   |   |   |   |--- URL_of_Anchor <= 0.50
+|   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- URL_of_Anchor >  0.50
+|   |   |   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- SSLfinal_State >  0.50
+|   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |--- URL_of_Anchor <= -0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- URL_of_Anchor >  -0.50
+|   |   |   |   |   |--- Request_URL <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Request_URL >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |--- URL_of_Anchor <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- URL_of_Anchor >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |--- class: 1
+|   |--- popUpWidnow >  -0.50
+|   |   |--- SSLfinal_State <= 0.50
+|   |   |   |--- URL_of_Anchor <= -0.50
+|   |   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- URL_of_Anchor >  -0.50
+|   |   |   |   |--- Request_URL <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- Request_URL >  0.50
+|   |   |   |   |   |--- web_traffic <= -0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- web_traffic >  -0.50
+|   |   |   |   |   |   |--- popUpWidnow <= 0.50
+|   |   |   |   |   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- popUpWidnow >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |--- SSLfinal_State >  0.50
+|   |   |   |--- URL_Length <= -0.50
+|   |   |   |   |--- age_of_domain <= 0.00
+|   |   |   |   |   |--- Request_URL <= -0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- Request_URL >  -0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- age_of_domain >  0.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- URL_Length >  -0.50
+|   |   |   |   |--- class: 1

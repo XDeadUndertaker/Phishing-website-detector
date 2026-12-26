@@ -1,0 +1,5 @@
+Model,Split,Accuracy,F1,Recall
+Decision Tree,Normal,0.89,0.907,0.897
+Decision Tree,Identical rows kept together,0.883,0.9,0.889
+Random Forest,Normal,0.903,0.918,0.913
+Random Forest,Identical rows kept together,0.894,0.91,0.904
