@@ -2,7 +2,7 @@
 
 Two machine learning models that sort websites into **legitimate** or **phishing/suspicious**, and show which features drove each decision.
 
-This started as a university machine learning assignment. This version adds extra checks on how far the results can be trusted.
+This started as a university machine learning project. This version adds extra checks on how far the results can be trusted.
 
 ## Results
 
@@ -69,7 +69,3 @@ Then choose **Run > Run All Cells**. Charts are saved in `figures/` and tables i
 Abdelhamid, N. (2014). *Website Phishing* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5B301
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data file is unchanged.
-
-## Use of AI
-
-AI tools helped write and review the code and this README.
